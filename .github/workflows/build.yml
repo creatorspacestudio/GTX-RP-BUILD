@@ -18,21 +18,15 @@ jobs:
       - name: Install sampctl
         run: |
           curl -fsSL https://raw.githubusercontent.com/Southclaws/sampctl/master/scripts/install-bin.sh | bash
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-          command -v sampctl || true
-
-      - name: Verify sampctl
-        run: sampctl version
+          chmod +x ./sampctl
+          echo "$GITHUB_WORKSPACE" >> "$GITHUB_PATH"
+          ./sampctl version
 
       - name: Install dependencies
         run: sampctl ensure
-        env:
-          SAMPCTL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Compile OpenRP
         run: sampctl build main
-        env:
-          SAMPCTL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload compiled gamemode
         uses: actions/upload-artifact@v4
