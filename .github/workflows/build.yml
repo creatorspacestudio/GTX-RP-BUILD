@@ -1,0 +1,42 @@
+name: GTX RP Pawn Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Install sampctl
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/Southclaws/sampctl/master/scripts/install-bin.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          command -v sampctl || true
+
+      - name: Verify sampctl
+        run: sampctl version
+
+      - name: Install dependencies
+        run: sampctl ensure
+        env:
+          SAMPCTL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Compile OpenRP
+        run: sampctl build main
+        env:
+          SAMPCTL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload compiled gamemode
+        uses: actions/upload-artifact@v4
+        with:
+          name: GTX-RP-GAMEMODE
+          path: gamemodes/gamemode.amx
+          if-no-files-found: error
