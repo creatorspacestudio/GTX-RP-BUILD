@@ -25,6 +25,9 @@ jobs:
       - name: Install dependencies
         run: sampctl ensure
 
+      - name: Prepare secrets file
+        run: cp gamemodes/config/secrets.example.pwn gamemodes/config/secrets.pwn
+
       - name: Compile OpenRP
         run: sampctl build main --verbose
 
