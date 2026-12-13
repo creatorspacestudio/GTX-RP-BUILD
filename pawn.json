@@ -1,8 +1,8 @@
 {
   "user": "your-github-user",
   "repo": "openrp-framework",
-  "entry": "gamemodes\\gamemode.pwn",
-  "output": "gamemodes\\gamemode.amx",
+  "entry": "gamemodes/gamemode.pwn",
+  "output": "gamemodes/gamemode.amx",
   "dependencies": [
     "sampctl/samp-stdlib",
     "Y-Less/samp-plugin-crashdetect:v4.22",
