@@ -6,7 +6,7 @@
 // Commands: /gatedelete /gatespeed /door /toll /gate
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 #if !defined GATE_RESET_TIME
 	#define GATE_RESET_TIME 15000 // ms

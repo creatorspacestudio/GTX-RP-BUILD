@@ -44,7 +44,7 @@ AnimationLoop(playerid, const animlib[], const animname[], Float: speed, loop, l
 	return true ;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerDeath(playerid, killerid, reason)
 {
 	// if they die whilst performing a looping anim, we should reset the state

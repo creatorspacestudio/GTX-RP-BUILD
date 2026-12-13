@@ -6,7 +6,7 @@
 
 // Stock skins (0-311) by default. Optional ACP models are loaded by skins/custom.pwn.
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 #include "skins/custom.pwn"
 
 SetPlayerSkinEx(playerid, skinid, bool:add_wardrobe = false) {

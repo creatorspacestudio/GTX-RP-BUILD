@@ -14,7 +14,7 @@
 // driver and passengers are each evaluated independently -- every unbelted
 // occupant of the same crash takes injury, belted ones are skipped.
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 // Tuning. TRP_GetVehicleSpeed() ~= velocity magnitude * 90, so roughly:
 //   ~30 = 60 km/h, ~45 = 90 km/h, ~60 = 120 km/h.

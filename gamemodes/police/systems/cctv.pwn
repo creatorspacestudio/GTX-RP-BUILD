@@ -5,7 +5,7 @@
 // Commands: /cctv /exitcctv
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 // -----------------------------------------------------------------------
 // CCTV rooms - players must be inside one to use /cctv.

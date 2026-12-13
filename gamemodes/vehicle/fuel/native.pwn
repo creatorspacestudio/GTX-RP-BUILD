@@ -236,7 +236,7 @@ public OnPlayerKeyStateChange(playerid, newkeys, oldkeys) {
 	forward fuels_OnPlayerKeyStateChange(playerid, newkeys, oldkeys);
 #endif
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnRemoveBuilding() {
 	// Idlewood Gas
 	RemoveBuilding( 1676, 1941.6563, -1778.4531, 14.1406, 0.25);

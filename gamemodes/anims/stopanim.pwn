@@ -93,12 +93,12 @@ stock AnimationCheck(playerid, bool:checkCuffs=false)
     return true;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid) {
 	IsSmoking[playerid] = false;
 	return 1;
 }
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerDisconnect(playerid, reason) {
 	IsSmoking[playerid] = false;
 	return 1;

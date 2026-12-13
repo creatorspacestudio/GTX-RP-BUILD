@@ -1104,7 +1104,7 @@ hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys) {
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnStartSQL() {
     DrugDealer_Initialize();
 }

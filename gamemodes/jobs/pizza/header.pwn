@@ -318,7 +318,7 @@ CMD:endpizza(playerid, params[]) {
 	return true;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys) {
 

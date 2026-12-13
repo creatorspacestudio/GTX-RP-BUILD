@@ -9,7 +9,7 @@
 // New quiz-based driving test
 // Written by Sporky (www.github.com/sporkyspork)
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 #define TOTAL_DMV_DIALOGS 8
 

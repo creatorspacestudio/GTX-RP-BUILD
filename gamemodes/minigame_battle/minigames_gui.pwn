@@ -19,7 +19,7 @@ new PlayerText:WagerPTD[MAX_PLAYERS][4];
 new PlayerText:FeedbackTD[MAX_PLAYERS];
 
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 hook OnGameModeInit() {
     GameTD[GAME_LOWRIDER][0] = TextDrawCreate(292.000000, 350.000000, "LD_BEAT:cring");

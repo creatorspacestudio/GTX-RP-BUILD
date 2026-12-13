@@ -927,7 +927,7 @@ ShowQuickRestockPriceDialog(playerid, npc_slot, drug_type) {
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerDisconnect(playerid, reason) {
     PlayerIsBuying[playerid] = false;
     return 1;

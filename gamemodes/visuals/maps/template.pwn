@@ -5,12 +5,12 @@
 // visuals/maps/header.pwn.
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnRemoveBuilding() {
     //RemoveBuilding(5523, 2021.6563, -1810.7266, 18.6016, 0.25);
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnGameModeInit() {
     LoadTemplateMap();
     return 1;

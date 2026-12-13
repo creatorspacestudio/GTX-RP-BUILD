@@ -6,7 +6,7 @@
 
 //#include "config/gui/gui_datetime.pwn"
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 // Cross hook
 new PlayerText:zoneTextDraw[MAX_PLAYERS] = {PlayerText:INVALID_TEXT_DRAW, ...};

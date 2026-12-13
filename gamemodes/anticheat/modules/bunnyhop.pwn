@@ -10,7 +10,7 @@
 // 
 
 
-#include <YSI_Coding\y_hooks> // A library which lets us hook SAMP callbacks
+#include <YSI_Coding/y_hooks> // A library which lets us hook SAMP callbacks
 
 static enum E_PLAYER_JUMP_VARS
 {
@@ -94,7 +94,7 @@ hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
 	return 1;
 }
 // Anti BMX-hop
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
 {
 	if((newkeys & KEY_ACTION) && !(oldkeys & KEY_ACTION))
@@ -120,7 +120,7 @@ hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
 static bool:PlayerChickenRunCD[MAX_PLAYERS];
 static PunchCount[MAX_PLAYERS];
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
 {
     if (GetPlayerSpecialAction(playerid) == SPECIAL_ACTION_USEJETPACK)
@@ -165,7 +165,7 @@ public UnfreezePlayer(playerid)
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid)
 {
     PlayerChickenRunCD[playerid] = false;

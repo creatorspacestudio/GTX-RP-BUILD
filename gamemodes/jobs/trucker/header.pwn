@@ -455,7 +455,7 @@ CMD:canceldelivery(playerid, params[]) {
 // ---------------------------------------------------------------------------
 // Hooks
 // ---------------------------------------------------------------------------
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 hook OnPlayerKeyStateChange(playerid, newkeys, oldkeys) {
 

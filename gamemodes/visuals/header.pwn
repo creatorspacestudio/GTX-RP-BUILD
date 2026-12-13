@@ -19,7 +19,7 @@
 //#include "visuals/snow.pwn"
 //#include "visuals/interiors/cagefight.pwn"
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 new bool: IsPlayerFinishedDownloading [ MAX_PLAYERS ] ;
 

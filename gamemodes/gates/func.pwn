@@ -279,7 +279,7 @@ public OnPlayerEditDynamicObject(playerid, STREAMER_TAG_OBJECT:objectid, respons
 	forward gate_OnPlayerEditDynamicObject(playerid, STREAMER_TAG_OBJECT:objectid, response, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz);
 #endif
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnGameModeInit() {
 
 	CreateDynamic3DTextLabel("{FF8000}[PRISON]\n/prisongates {FFFFFF}to open all gates",

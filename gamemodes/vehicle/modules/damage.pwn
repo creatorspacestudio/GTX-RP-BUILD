@@ -4,7 +4,7 @@
 // blow one up) and low health is kept above a safe floor.
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 // Vehicles never explode from crash/gunfire damage - only Chopshop_ExplodeVehicle is allowed
 // to set E_VEHICLE_CAN_EXPLODE. A fixed-interval sweep (matching the old script's

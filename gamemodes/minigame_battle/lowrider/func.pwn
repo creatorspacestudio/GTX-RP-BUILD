@@ -11,7 +11,7 @@
 // --------------------------------------------------------------------------------------------- //
 */
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 #define LOWRIDER_TD_X_MAX (575.0)
 #define LOWRIDER_TD_X_MIN (270.0)
@@ -60,7 +60,7 @@ new Timer:ResultTimer[MAX_PLAYERS]; // Same as above, for results TD
 new LastLabelScore[MAX_PLAYERS][2]; // [playerid][0] = own score, [1] = opponent score
 
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid) {
 
     LowriderScoreLabel[playerid] = DynamicText3D:INVALID_3DTEXT_ID;

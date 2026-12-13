@@ -13,7 +13,7 @@
 //  /dealerresign  give the dealership up
 // An owner who stays offline for DEALER_INACTIVE_DAYS loses the dealership (foreclosure).
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 // The dealership the player owns, if they are standing at it.
 static Dealer_GetOwnedHere(playerid) {

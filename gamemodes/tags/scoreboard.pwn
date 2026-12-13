@@ -126,19 +126,19 @@ UpdateTabList(playerid, forplayerid)
 }
 
 // Hooks
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerStreamIn(playerid, forplayerid) { 
     UpdateTabList(playerid, forplayerid);
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid) { 
     UpdateTabListForPlayer(playerid) ;
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerSpawn(playerid) { 
     
     SetPlayerColor(playerid, 0xDEDEDEFF);
@@ -147,7 +147,7 @@ hook OnPlayerSpawn(playerid) {
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid) {
     SetPlayerColor(playerid, 0x000000FF);
 

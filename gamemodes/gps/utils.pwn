@@ -4,7 +4,7 @@
 // GPS_ClearCheckpoint() removes it. Used by jobs and the /gps command.
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 GPS_OnPlayerDisconnect ( playerid ) {
 	// Needed for logout
 

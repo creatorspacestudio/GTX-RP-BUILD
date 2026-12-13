@@ -4,7 +4,7 @@
 // ============================================================================
 
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 new prevWeapon[MAX_PLAYERS];
 new scrollDelayTick[MAX_PLAYERS];

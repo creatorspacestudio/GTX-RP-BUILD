@@ -4,7 +4,7 @@
 // Commands: /afklist
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 enum e_PLAYER_DATA {
 	e_PLAYER_FLAGS:e_bFlags,
 	Float:e_fPacket

@@ -4,7 +4,7 @@
 // ============================================================================
 
 #include <a_samp>
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 #define HOLSTER_SLOT E_ATTACH_INDEX_HOLSTER_LONGGUN
 #define HOLSTER_UPDATE_MS 300

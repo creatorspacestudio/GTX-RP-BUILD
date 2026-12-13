@@ -4,7 +4,7 @@
 // AC_CheatDetected in this gamemode. Memory addresses only apply to the listed clients;
 // unknown client versions are skipped instead of probing invalid addresses.
 // ============================================================================
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 #define MOBILE_CLIENT "ED40ED0E8089CC44C08EE9580F4C8C44EE8EE990"
 

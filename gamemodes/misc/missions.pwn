@@ -744,7 +744,7 @@ public OnMissionTimerUpdate(playerid) {
     return 1;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 hook OnGameModeInit() {
     Iter_Init(ActiveMissions);

@@ -9,7 +9,7 @@
 new bool: PausedAnticheat[MAX_PLAYERS];
 new PausedAnticheatTime[MAX_PLAYERS];
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid) {
     PausedAnticheat[playerid] = false;
     PausedAnticheatTime[playerid] = 0;

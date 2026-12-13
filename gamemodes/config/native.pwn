@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid) {
 	forward config_OnPlayerConnect(playerid);
 #endif
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnRemoveBuilding() {
 #if FEATURE_REMOVE_STOCK_GRAFFITI
 	RemoveBuilding(1490, 0.0, 0.0, 0.0, 10000.0 );

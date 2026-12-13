@@ -170,7 +170,7 @@ static Paycheck_TryRestore(playerid) {
 	Paycheck_Saved[slot][pcs_char] = 0;
 }
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 
 hook ORP_OnCloseConnection(playerid, reason) {
 

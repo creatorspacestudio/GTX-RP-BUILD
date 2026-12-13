@@ -101,7 +101,7 @@ new const Float:sc_VendingMachines[][E_VENDING_MACHINE] = {
 new s_VendingMachineObject[sizeof(sc_VendingMachines)] = {-1, ...};
 new s_VendingMachineArea[sizeof(sc_VendingMachines)] = {-1, ...};
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnRemoveBuilding() {
 	RemoveDefaultVendingMachines();
 }

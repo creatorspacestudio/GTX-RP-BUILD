@@ -8,7 +8,7 @@
 new weaponShotCooldown[MAX_PLAYERS] ;
 
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 hook OnPlayerConnect(playerid) {
 
     weaponShotCooldown[playerid] = 0 ;

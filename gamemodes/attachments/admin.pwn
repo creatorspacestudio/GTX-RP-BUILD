@@ -5,7 +5,7 @@
 // Commands: /spoofattach
 // ============================================================================
 
-#include <YSI_Coding\y_hooks>
+#include <YSI_Coding/y_hooks>
 CMD:spoofattach(playerid, params[]) {
 	if ( GetPlayerAdminLevel ( playerid ) < ADMIN_LVL_GENERAL ) {
 
