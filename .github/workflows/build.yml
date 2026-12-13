@@ -26,7 +26,7 @@ jobs:
         run: sampctl ensure
 
       - name: Compile OpenRP
-        run: sampctl build main
+        run: sampctl build main --verbose
 
       - name: Upload compiled gamemode
         uses: actions/upload-artifact@v4
