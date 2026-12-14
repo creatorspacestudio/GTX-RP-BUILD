@@ -21,7 +21,7 @@
 // login: no reload command, no restart, no cache to go stale. That costs one indexed
 // lookup per connection, and the VPN lookup itself was already asynchronous.
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Fire the actual proxy/hosting lookup for a player who isn't whitelisted.
 static VPN_StartProxyCheck(playerid)

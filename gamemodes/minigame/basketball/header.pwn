@@ -52,7 +52,7 @@ Basketball_Init() {
 */
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnRemoveBuilding()
 {
 	//Removing basketball hoops from SP

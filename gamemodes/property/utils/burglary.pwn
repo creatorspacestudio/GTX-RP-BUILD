@@ -6,7 +6,7 @@
 // Commands: /burglary /sellgoods
 // ============================================================================
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 forward BurglaryAlarm_Fire(propertyid);
 

@@ -1,6 +1,6 @@
 #include <a_samp>
 #include <a_mysql>
-#include <YSI_Extra/y_inline_mysql>
+#include <YSI_Extra\y_inline_mysql>
 
 new MySQL:mysql;
 MySQL_Init()

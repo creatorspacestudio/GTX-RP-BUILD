@@ -8,7 +8,7 @@ new Float: garbageJobStartPosX[MAX_PLAYERS], Float: garbageJobStartPosY[MAX_PLAY
 
 new GarbageAssignedObject[MAX_PLAYERS], GarbageAssignedModel[MAX_PLAYERS];
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerDisconnect(playerid, reason) {
     GarbageJob_CancelData(playerid);
     return 1;

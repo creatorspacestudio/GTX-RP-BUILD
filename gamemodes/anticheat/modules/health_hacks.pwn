@@ -19,7 +19,7 @@ static playerHealthHackFlags[MAX_PLAYERS];
 static playerLastTookDamage[MAX_PLAYERS];
 
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 hook OnPlayerGiveDamage(playerid, damagedid, Float:amount, weaponid, bodypart) {
     if(!IsAntiCheatPaused(playerid) && !IsAnticheatGloballyPaused(AC_HEALTH)) {
@@ -38,7 +38,7 @@ hook OnPlayerGiveDamage(playerid, damagedid, Float:amount, weaponid, bodypart) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
 
     internalACHealth[playerid] = 100.0;
@@ -50,7 +50,7 @@ hook OnPlayerConnect(playerid) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerUpdate(playerid) {
     if(!IsAntiCheatPaused(playerid) && !IsAnticheatGloballyPaused(AC_HEALTH)) {
 

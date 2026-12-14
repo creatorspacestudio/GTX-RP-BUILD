@@ -16,7 +16,7 @@ static Float: playerPos[MAX_PLAYERS][3];
 static playerTpDetections[MAX_PLAYERS];
 static lastPlayerTpDetection[MAX_PLAYERS];
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     playerTeleportDelay[playerid] = 0;
     playerInterior[playerid] = 0;
@@ -25,13 +25,13 @@ hook OnPlayerConnect(playerid) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerSpawn(playerid) { 
     GetPlayerPos(playerid, playerPos[playerid][0], playerPos[playerid][1], playerPos[playerid][2]);
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerExitVehicle(playerid, vehicle) {
 
     GetPlayerPos(playerid, playerPos[playerid][0], playerPos[playerid][1], playerPos[playerid][2]);
@@ -40,7 +40,7 @@ hook OnPlayerExitVehicle(playerid, vehicle) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerStateChange(playerid, newstate, oldstate)
 {
     GetPlayerPos(playerid, playerPos[playerid][0], playerPos[playerid][1], playerPos[playerid][2]);

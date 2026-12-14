@@ -321,7 +321,7 @@ new Float: CuffCoords[312][9] = {
 {0.030000, 0.048000, -0.025000, -8.699912, -25.800001, 83.799911, 1.027001, 3.036999, 1.621996} // 311
 };
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 static enum E_CUFFED_PLAYER_DATA
 {

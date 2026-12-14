@@ -21,7 +21,7 @@
 //   /musicsource goto [id]
 // Wherever [id] is left out, the nearest source within 15 metres is used.
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 #define MAX_MUSIC_SOURCES               (128)
 #define INVALID_MUSIC_SOURCE            (-1)

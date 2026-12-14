@@ -1,6 +1,6 @@
 // Firm registration and membership workflow. All delayed operations retain a
 // character ID and session generation; a reused player slot is never trusted.
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Revalidate a captured character before replying to an asynchronous request.
 stock bool:Firm_SameSession(playerid,character_id,session) {

@@ -20,10 +20,10 @@
 #include "sscanf2"
 
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 DEFINE_HOOK_REPLACEMENT(Vehicle, Veh);
 
-#include <YSI_Coding/y_inline>
+#include <YSI_Coding\y_inline>
 #include <ww_mysql>
 #include "config/runtime/catalog.pwn"
 #include <samp_bcrypt>
@@ -33,9 +33,9 @@ DEFINE_HOOK_REPLACEMENT(Vehicle, Veh);
 #define GetDynamicObjectModel(%0) Streamer_GetIntData(STREAMER_TYPE_OBJECT, %0, E_STREAMER_MODEL_ID)
 
 #include <zcmd>
-#include <YSI_Visual/y_dialog>
-#include <YSI_Coding/y_timers>
-#include <YSI_Data/y_iterate>
+#include <YSI_Visual\y_dialog>
+#include <YSI_Coding\y_timers>
+#include <YSI_Data\y_iterate>
 #include <progress2>
 
 // misc

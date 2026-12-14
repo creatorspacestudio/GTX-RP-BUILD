@@ -833,7 +833,7 @@ CMD:drophold(playerid)
 	return true;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 hook OnPlayerEditAttachedObj(playerid, response, index, modelid, boneid, Float:fOffsetX, Float:fOffsetY, Float:fOffsetZ, Float:fRotX, Float:fRotY, Float:fRotZ, Float:fScaleX, Float:fScaleY, Float:fScaleZ)
 {

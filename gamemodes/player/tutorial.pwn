@@ -37,7 +37,7 @@ CMD:tutorial(playerid) {
 	return SendClientMessage(playerid, COLOR_ERROR, "The tutorial is currently disabled." ) ;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
 	TutorialSkipCooldown[playerid] = 0;
 	return 1;

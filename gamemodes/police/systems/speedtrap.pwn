@@ -4,7 +4,7 @@
 // Commands: /speedtrap
 // ============================================================================
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Storage for trap state
 new Float:gSpeedTrapX[MAX_PLAYERS];

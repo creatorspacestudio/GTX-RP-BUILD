@@ -60,7 +60,7 @@ new legalmods[48][22] = {
         {603, 1145,1144,1143,1142,1024,1023,1020,1019,1018,1017,1007,1006,1001,0000,0000,0000,0000,0000}
 };
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnVehicleMod(playerid, vehicleid, componentid) {
     new vehicleide = GetVehicleModel(vehicleid);
     new modok = islegalcarmod(vehicleide, componentid);

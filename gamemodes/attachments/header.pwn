@@ -9,8 +9,8 @@
 #include <a_samp>
 #include <sscanf2>
 #include <zcmd>
-#include <YSI_Visual/y_dialog>
-#include <YSI_Coding/y_inline>
+#include <YSI_Visual\y_dialog>
+#include <YSI_Coding\y_inline>
 #include <streamer>
 #include <strlib>
 

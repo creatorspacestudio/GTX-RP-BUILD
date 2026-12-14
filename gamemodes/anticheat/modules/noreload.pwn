@@ -14,7 +14,7 @@ new playerBulletsFired[MAX_PLAYERS]; // this is affected by rapid fire, so it mu
 // static playerNRLastWeaponFired[MAX_PLAYERS];
 // static noReloadDetections[MAX_PLAYERS];
 
-// #include <YSI_Coding/y_hooks>
+\\ #include <YSI_Coding\y_hooks>
 // hook OnPlayerConnect(playerid) {
 //     playerBulletsFired[playerid] = 0;
 //     lastNoReloadDetection[playerid] = 0;
@@ -23,7 +23,7 @@ new playerBulletsFired[MAX_PLAYERS]; // this is affected by rapid fire, so it mu
 //     return 1;
 // }
 
-// #include <YSI_Coding/y_hooks>
+\\ #include <YSI_Coding\y_hooks>
 // hook OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ) {
 
 //     if(DidPlayerScrollWeapon(playerid)) {

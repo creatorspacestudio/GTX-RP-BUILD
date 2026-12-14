@@ -10,7 +10,7 @@ new Text: td_fade = Text: INVALID_TEXT_DRAW ;
 new IsFadeActive[MAX_PLAYERS] ;
 new FadingStatus[MAX_PLAYERS] ;
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
 
     IsFadeActive[playerid] = 0;

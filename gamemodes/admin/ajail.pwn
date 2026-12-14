@@ -23,7 +23,7 @@
 	#define ADMIN_JAIL_POS_INT (RuntimeLocations[RT_LOC_ADMIN_JAIL][RLOC_INTERIOR]) // Cached database setting; edit through ACP.
 #endif
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 #define ADMIN_JAIL_WORLD (RuntimeLocations[RT_LOC_ADMIN_JAIL][RLOC_WORLD]) // Cached database setting; edit through ACP.
 // Measured 2DFX emitter offset inside stock SAMP.img/fire.dff (model 18688).
 #define ADMIN_JAIL_FIRE_OFFSET_X 0.001708984375

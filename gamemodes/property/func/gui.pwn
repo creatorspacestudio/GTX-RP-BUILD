@@ -3,7 +3,7 @@
 // Property HUD: the name and address label shown when a player nears an entrance.
 // ============================================================================
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Set from OnPlayerGiveDamage when two players hurt each other; checked in Property_Enter.
 new PlayerLastCombatAt[MAX_PLAYERS];

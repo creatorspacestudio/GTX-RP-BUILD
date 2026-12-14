@@ -4,7 +4,7 @@
 // Fire/Sprint to rise, Aim/Walk to descend and Jump to accelerate; Enter stops flight.
 // Requires admin duty (or RCON admin). Health stays managed by the injury system.
 // ============================================================================
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 new bool:OnFly[MAX_PLAYERS];
 forward SurflyMode(playerid);

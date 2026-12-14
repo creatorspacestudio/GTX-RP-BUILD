@@ -19,7 +19,7 @@ enum E_DANCING_MINIGAME {
 
 new mgDancing[MAX_PLAYERS][E_DANCING_MINIGAME];
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     
     mgDancing[playerid][E_DANCING_RIVAL] = INVALID_PLAYER_ID;

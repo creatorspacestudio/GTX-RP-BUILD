@@ -953,7 +953,7 @@ Dealer_ClosePlacementMenus(sqlid) {
 
 // Bump only this dealership's placement generation, then close its open menus.
 Dealer_PlacementChanged(dealerid) {DealerGeneration[dealerid]++;return Dealer_ClosePlacementMenus(Dealerships[dealerid][dealership_sqlid]);}
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 // A reused player slot must not inherit a previous player's purchase context.
 hook OnPlayerConnect(playerid) {
     DealerMenuId[playerid]=0;DealerMenuGeneration[playerid]=-1;DealerMenuDiscount[playerid]=0;

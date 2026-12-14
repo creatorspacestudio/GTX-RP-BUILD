@@ -180,7 +180,7 @@ timer Beanbag_ReAppendAnim[750](playerid) {
 	return true ;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 hook OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {

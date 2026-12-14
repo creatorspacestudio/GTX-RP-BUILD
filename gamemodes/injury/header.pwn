@@ -129,7 +129,7 @@ public OnPlayerDeath(playerid, killerid, reason) {
 
 
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerSpawn(playerid) {
 
 	SetPlayerTeam(playerid, 1);

@@ -7,7 +7,7 @@
 #define MAX_SPIKES 10
 #define SPIKES_DURATION 7200
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 static enum E_SPIKE_DATA
 {

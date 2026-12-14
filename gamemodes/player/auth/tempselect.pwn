@@ -7,7 +7,7 @@
 // Temporary *Basic* Character Select (Fix for crashing)
 // By Spooky (www.github.com/sporkyspork)
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 enum E_CLASS_SELECTION_DATA {
 

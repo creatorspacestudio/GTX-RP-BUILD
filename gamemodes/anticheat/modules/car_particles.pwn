@@ -5,7 +5,7 @@
 // ============================================================================
 
 // This is taken fron fuckCleo.inc 0.3.5 by Lorenc_. Credits to Cessil, Infamous and [FeK]Drakins, JernejL
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 new fC_PartSpamCount[MAX_PLAYERS];
 new fC_PartTick[MAX_PLAYERS];

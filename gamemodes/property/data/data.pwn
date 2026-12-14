@@ -432,7 +432,7 @@ Property_GetType(prop_enum_id)
 }
 
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnStartSQL() {
 
 	// setup static buy points for enex ints

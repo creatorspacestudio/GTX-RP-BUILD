@@ -11,7 +11,7 @@
 // MySQL Player Logs viewable/filterable with dialogs ingame
 // Written by Sporky (www.github.com/sporkyspork)
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 #include <strlib>
 
 enum E_LOG_TYPES_INFO

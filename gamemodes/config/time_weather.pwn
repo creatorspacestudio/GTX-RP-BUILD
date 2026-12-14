@@ -6,7 +6,7 @@
 // Commands: /settime /setweather /timeinfo
 // ============================================================================
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 #define TIME_UPDATE_INTERVAL    8000    // 4.5 seconds
 #define WEATHER_CHANGE_CHANCE   5      // 15% chance per hour

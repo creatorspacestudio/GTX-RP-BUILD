@@ -51,7 +51,7 @@ static playerLastShotTick[MAX_PLAYERS];
 static lastRapidFireDetection[MAX_PLAYERS];
 static rapidFireDetections[MAX_PLAYERS];
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     playerLastWeaponFired[playerid] = 0;
     playerLastShotTick[playerid] = 0;
@@ -61,7 +61,7 @@ hook OnPlayerConnect(playerid) {
 }
 
 /*
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ) {
     
     if(!IsAntiCheatPaused(playerid)) {

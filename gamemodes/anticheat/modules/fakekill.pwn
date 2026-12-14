@@ -7,7 +7,7 @@
 new Float: fC_LastDeath[MAX_PLAYERS];
 new Float: fC_DeathSpam[MAX_PLAYERS];
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     fC_LastDeath[playerid] = 0;
     fC_DeathSpam[playerid] = 0;

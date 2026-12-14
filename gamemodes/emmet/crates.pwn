@@ -6,7 +6,7 @@
 // ============================================================================
 
 // This spawns random crates around the map every 6 hours. It gives you access to rare weapons.
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Data
 enum _:CRATE_RARITIES {

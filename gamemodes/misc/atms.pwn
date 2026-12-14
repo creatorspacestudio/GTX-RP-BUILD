@@ -26,7 +26,7 @@ enum E_ATM_DATA {
 static ATMData[ATM_MAX][E_ATM_DATA];
 static ATMCount = 0;                    
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 // Returns the first free ATM slot.
 static FindFreeATMSlot() {
@@ -181,7 +181,7 @@ public  OnATMDeleted(playerid, index, dbid) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnStartSQL() {
     LoadATMs();
     return 1;

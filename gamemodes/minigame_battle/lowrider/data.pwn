@@ -77,7 +77,7 @@ new Lowrider[MAX_PLAYERS][E_LOWRIDER_MINIGAME];
 new g_CurrentChallengePot[MAX_PLAYERS] = {0, ...};
 new g_CurrentChallengePotOwner[MAX_PLAYERS] = {INVALID_PLAYER_ID, ...};
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     
     Lowrider[playerid][E_LOWRIDER_RIVAL] = INVALID_PLAYER_ID;

@@ -10,7 +10,7 @@
 // Character Attributes/Sheets (with char creation integration)
 // By Spooky (www.github.com/sporkyspork)
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 
 static CharAttDlgStr[1024];
 

@@ -197,7 +197,7 @@ CMD:fakename(playerid, params[]) {
 	return true ;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerConnect(playerid) {
     foreach(new targetid: Player) {
         ShowPlayerNameTagForPlayer(targetid, playerid, true); // Enable names from connector for everybody.
@@ -205,7 +205,7 @@ hook OnPlayerConnect(playerid) {
 	return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerSpawn(playerid) {
 	foreach(new targetid: Player) {
         if(IsPlayerMasked(targetid)) {
@@ -215,7 +215,7 @@ hook OnPlayerSpawn(playerid) {
 	return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerStreamIn(playerid, forplayerid) { 
 	if(IsPlayerMasked(playerid)) {
 		ShowPlayerNameTagForPlayer(forplayerid, playerid, false); 
@@ -223,7 +223,7 @@ hook OnPlayerStreamIn(playerid, forplayerid) {
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid) { 
 	foreach(new targetid: Player) {
         if(IsPlayerMasked(targetid)) {

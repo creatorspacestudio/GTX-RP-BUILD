@@ -263,7 +263,7 @@ CMD:aooc(playerid, params[]) {
 }
 
 // PMS
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 #define MAX_PM_BLOCKS 15
 
 enum E_BLOCKED_PM

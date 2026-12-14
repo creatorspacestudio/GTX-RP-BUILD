@@ -16,7 +16,7 @@ static Float:internalVehABPosX[MAX_PLAYERS], Float:internalVehABPosY[MAX_PLAYERS
 static Float:internalPassABPosX[MAX_PLAYERS], Float:internalPassABPosY[MAX_PLAYERS], Float:internalPassABPosZ[MAX_PLAYERS], internalPassABLastCall[MAX_PLAYERS];
 
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnPlayerDisconnect(playerid, reason)
 {
     internalABPosX[playerid] = 0.0;
@@ -32,7 +32,7 @@ hook OnPlayerDisconnect(playerid, reason)
     return 1;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 hook OnIncomingPacket(playerid, packetid, BitStream:bs)
 {
     if(!IsAntiCheatPaused(playerid) && !IsAnticheatGloballyPaused(AC_AIRBREAK)) {

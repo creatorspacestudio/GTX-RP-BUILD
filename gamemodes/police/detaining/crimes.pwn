@@ -1880,7 +1880,7 @@ CMD:mycrimes(playerid)
     return true;
 }
 
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 // Developer helper that prints the whole penal code in forum format (not used at runtime).
 PrintCrimes()
 {

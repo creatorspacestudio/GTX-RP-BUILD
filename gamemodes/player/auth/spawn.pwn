@@ -242,7 +242,7 @@ stock SavePlayerDrawDistanceSetting(playerid) {
 
 
 new SkipCooldown[MAX_PLAYERS];
-#include <YSI_Coding/y_hooks>
+#include <YSI_Coding\y_hooks>
 // Shows the draw distance information dialog.
 ShowDrawDistanceInfo(playerid) {
     SkipCooldown[playerid] = gettime() + 3;
@@ -410,7 +410,7 @@ static CheckLegacyRefunds(playerid)
 // Example is below, always include y_hooks at the top of the file first (so that the same hook in different files don't conflict)
 
 
-// #include <YSI_Coding/y_hooks>
+\\ #include <YSI_Coding\y_hooks>
 
 /*
 	hook ORP_OnCharacterSpawn(playerid, isrespawn)
