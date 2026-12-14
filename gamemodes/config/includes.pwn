@@ -45,7 +45,7 @@ DEFINE_HOOK_REPLACEMENT(Vehicle, Veh);
 #define ENABLE_3D_TRYG_YSI_SUPPORT
 #include <3DTryg>
 
-#include <menustore>
+#include <MenuStore>
 #include <iptrace>
 //#include "callbacks.pwn"	
 //#include <PawnPlus>
