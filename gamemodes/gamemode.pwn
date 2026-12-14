@@ -13,6 +13,7 @@
 // Default Pawn compiler dynamic pool (heap+stack) is only 16KB (4096 cells), which
 // this gamemode's deeply nested y_dialog/y_inline callbacks and large local string
 // buffers can exhaust, causing "Stack/heap collision" and cascading AMX corruption.
+#pragma compat 1
 #pragma dynamic 65500
 
 // legacy/colandreas.inc calls its own deprecated Iter_SafeRemove_1 internally -
